@@ -48,7 +48,7 @@
 		"@fastify/swagger-ui": "^2.0.0",
 		"@prisma/client": "^5.6.0",
 		"date-fns": "^2.30.0",
-		"fastify": "^4.24.3",
+		"fastify": "^5.7.3",
 		"node-fetch": "^3.3.2",
 		"pino": "^8.16.1",
 		"tsconfig-paths": "^4.2.0",
